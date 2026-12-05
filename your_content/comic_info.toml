@@ -15,7 +15,7 @@ pages = [
 ]
 
 [engine]
-version = "cms"
+version = "4908c1d55e7c53b3fd3406449bb66d672f35eaf1"
 
 [comic]
 name = "This is your new comic_git site!"
@@ -53,5 +53,5 @@ enabled = true
 repository = "comic-git/comic_git_dev"
 branch = "cms"
 backend_base_url = "https://github-oauth-worker-test-pgtx3iu5gq-uw.a.run.app"
-backend_auth_endpoint = "auth"
+backend_auth_endpoint = "auth/477398960"
 editorial_workflow = false
