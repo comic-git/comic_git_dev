@@ -1,0 +1,7 @@
+schema_version = 1
+repository_id = 477398960
+cms_branch = "cms"
+worker_origin = "https://github-oauth-worker-test-pgtx3iu5gq-uw.a.run.app"
+authorized_origins = [
+    "https://comic-git.github.io",
+]
